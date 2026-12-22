@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net8.0</TargetFramework></PropertyGroup><ItemGroup><PackageReference Include="NLayer" Version="1.11.0"/><PackageReference Include="NVorbis" Version="0.10.5"/></ItemGroup></Project>

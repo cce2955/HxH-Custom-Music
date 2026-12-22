@@ -1,0 +1,29 @@
+﻿# Build output
+bin/
+obj/
+dist/
+*.dll
+*.pdb
+*.exe
+
+# User music and generated caches
+CustomMusic/
+*.mp3
+*.ogg
+*.wav
+*.pcm
+
+# Game files
+GameAssembly.dll
+Assembly-CSharp.dll
+global-metadata.dat
+dump.cs
+script.json
+BepInEx/
+
+# Local files
+*.log
+*.bak
+*.zip
+.vs/
+.vscode/
